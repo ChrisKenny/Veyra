@@ -10,3 +10,5 @@ npm run dev
 ```
 
 Stack: React 19, Vite, React Router, lucide-react.
+
+Deploys automatically to Vercel on every push to `main`.
