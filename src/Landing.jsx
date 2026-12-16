@@ -29,7 +29,7 @@ function Nav() {
   return (
     <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
       <div className="container nav-inner">
-        <Link to="/" className="logo" aria-label="Veyra home"><img src="/img/logo.avif" alt="Veyra" width="105" height="30" /></Link>
+        <Link to="/" className="logo" aria-label="Veyra home"><img src="/img/logo.png" alt="Veyra" width="105" height="30" /></Link>
         <nav className="nav-links">{links.map(([l, h]) => <a key={l} href={h}>{l}</a>)}</nav>
         <div className="nav-cta">
           <Link to="/signin" className="signin">Sign in</Link>
@@ -91,7 +91,7 @@ function Hero() {
         </div>
         <div className="hero-art">
           {[560, 420, 280].map((s) => <span key={s} className="orbit" style={{ width: s, height: s }} />)}
-          <img className="person" src="/img/hero.avif" alt="Smiling Veyra customer holding a phone" width="640" height="637" fetchpriority="high" />
+          <img className="person" src="/img/hero.webp" alt="Smiling Veyra customer holding a phone" width="640" height="637" fetchpriority="high" />
           <div className="float" style={{ right: '2%', top: '38%', animationDelay: '-1s' }}><Toast /></div>
           <div className="float" style={{ right: '4%', top: '55%', animationDelay: '-3s' }}><VCard /></div>
           <div className="float" style={{ left: '22%', bottom: '4%', animationDelay: '-2s' }}><Balance /></div>
@@ -278,7 +278,7 @@ function Duo() {
           <h3>Introducing Veyra POS</h3>
           <p>We are proud to play a defining role in developing and supporting Africa’s fintechs to help transform digital finance and banking to purchase utilities.</p>
           <a href="#pos" className="btn btn-primary">Learn More <ArrowRight size={14} /></a>
-          <img className="device" src="/img/pos.avif" alt="Veyra POS terminal" width="200" height="299" />
+          <img className="device" src="/img/pos.webp" alt="Veyra POS terminal" width="200" height="299" />
           <div className="feat-chips">{['NFC Payments', 'Card Reader', 'Receipt Printer', 'Utility Payments'].map((c) => <span key={c}>{c}</span>)}</div>
         </div>
         <div className="duo-card duo-fin">
@@ -287,7 +287,7 @@ function Duo() {
           <p>We are proud to play a defining role in developing and supporting Africa’s fintechs to help transform digital finance and banking to purchase utilities.</p>
           <a href="#pos" className="btn btn-white">Learn More <ArrowRight size={14} /></a>
           <div className="photo">
-            <img src="/img/engineer.avif" alt="Engineer at an infrastructure project" />
+            <img src="/img/engineer.webp" alt="Engineer at an infrastructure project" />
             <div className="tags"><span>₦200M Max</span><span>Infrastructure loans</span></div>
           </div>
         </div>
@@ -340,7 +340,7 @@ function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
-          <div><span className="logo"><img src="/img/logowhite.avif" alt="Veyra" width="91" height="26" /></span><p className="tagline">A CBN-licensed digital microfinance bank for everyday Nigerians.</p></div>
+          <div><span className="logo"><img src="/img/logowhite.png" alt="Veyra" width="91" height="26" /></span><p className="tagline">A CBN-licensed digital microfinance bank for everyday Nigerians.</p></div>
           {Object.entries(cols).map(([h, ls]) => (
             <div key={h}><h5>{h}</h5><ul>{ls.map((l) => <li key={l}><a href="#">{l}</a></li>)}</ul></div>
           ))}

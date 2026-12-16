@@ -35,7 +35,7 @@ export function Panel({ img = 'woman', title, text, welcome }) {
   return (
     <aside className="auth-right">
       <div className={`panel ${welcome ? 'man' : ''}`}>
-        <img key={img} className="bg" src={`/img/${img}.avif`} alt="" />
+        <img key={img} className="bg" src={`/img/${img}.webp`} alt="" />
         {welcome ? (
           <>
             <div className="w-toast float"><Toast /></div>
@@ -60,7 +60,7 @@ export default function AuthLayout({ panel, children, centered, onBack }) {
       <div className="auth-left">
         <Globe />
         <div className="rings">{[420, 300, 180].map((s) => <i key={s} style={{ width: s, height: s }} />)}</div>
-        <div className="auth-logo"><Link to="/"><img src="/img/logo.avif" alt="Veyra" width="105" height="30" /></Link></div>
+        <div className="auth-logo"><Link to="/"><img src="/img/logo.png" alt="Veyra" width="105" height="30" /></Link></div>
         <div className={`auth-body ${centered ? 'centered' : ''}`}>
           {onBack && <button className="back" onClick={onBack}><ChevronLeft size={15} />Back</button>}
           {children}

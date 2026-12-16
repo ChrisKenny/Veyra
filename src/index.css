@@ -315,8 +315,8 @@ section.block { padding: 110px 0; }
 .panel .cap li i { width: 15px; height: 15px; border-radius: 50%; background: rgba(242,198,35,.85); display: grid; place-items: center; color: #3a2a00; }
 @keyframes capIn { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
 .panel.man::after { display: none; }
-.panel.man img.bg { transform: scale(1.5) translateY(-14%); transform-origin: 50% 50%; }
-.panel .w-card { position: absolute; left: 30%; top: 63%; z-index: 3; }
+.panel.man img.bg { object-position: 50% 100%; transform: scale(1.22) translateY(-9%); transform-origin: 50% 50%; }
+.panel .w-card { position: absolute; left: 30%; top: 66%; z-index: 3; }
 .panel .w-card .vcard { transform: rotate(-12deg); width: 46%; min-width: 220px; }
 .panel .w-toast { position: absolute; right: 7%; top: 50%; z-index: 3; }
 .panel .w-bal { position: absolute; left: 10%; bottom: 12%; z-index: 4; }
